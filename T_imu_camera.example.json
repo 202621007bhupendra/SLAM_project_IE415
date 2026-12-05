@@ -1,0 +1,9 @@
+{
+  "description": "Replace this example with the calibrated transform. T_imu_camera maps camera-frame coordinates into IMU-frame coordinates (camera pose expressed in IMU frame).",
+  "T_imu_camera": [
+    [1.0, 0.0, 0.0, 0.0],
+    [0.0, 1.0, 0.0, 0.0],
+    [0.0, 0.0, 1.0, 0.0],
+    [0.0, 0.0, 0.0, 1.0]
+  ]
+}
